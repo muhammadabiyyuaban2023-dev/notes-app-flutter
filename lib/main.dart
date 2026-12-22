@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'providers/note_provider.dart';
-import 'pages/home_page.dart';
+
 import 'pages/add_note_page.dart';
+import 'pages/home_page.dart';
+import 'providers/note_provider.dart';
 
 void main() {
   runApp(const MyApp());
@@ -17,10 +18,13 @@ class MyApp extends StatelessWidget {
       create: (context) => NoteProvider(),
       child: MaterialApp(
         title: 'Notes App',
+        debugShowCheckedModeBanner: false,
         theme: ThemeData(
-          primarySwatch: Colors.blue,
+          useMaterial3: true,
+          colorScheme: ColorScheme.fromSeed(
+            seedColor: const Color(0xFF2563EB),
+          ),
         ),
-        // ROUTING configuration:cite[4]:cite[9]
         initialRoute: '/',
         routes: {
           '/': (context) => const HomePage(),
