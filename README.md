@@ -4,8 +4,8 @@ Aplikasi catatan sederhana yang dibangun dengan Flutter sebagai mini project pra
 
 **Identitas**
 
-- Nama: Muhammad Abiyyu Aban
-- NIS: 14708 / 1810.063
+- Nama: Carlos Bayu Fernando Gausa
+- NIS: 14671 / 1773.063
 - Kelas: XI PPLG 1
 - Dikerjakan secara mandiri (tidak berkelompok)
 
