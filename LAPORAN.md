@@ -18,6 +18,10 @@ Tugas ini dirancang untuk dua siswa. Karena dikerjakan sendiri, kedua peran dike
 | Siswa 1 | Model `Note`, `NotesRepository` dengan Hive, `NotesListBloc` (event/state), pengujian unit & bloc | Selesai |
 | Siswa 2 | `NoteFormCubit`, `NotesListScreen`, `NoteFormScreen`, routing, integrasi, widget test, dokumentasi | Selesai |
 
+## Repository GitHub
+
+https://github.com/muhammadabiyyuaban2023-dev/notes-app-flutter/tree/hive-bloc
+
 ## Teknologi
 
 - Flutter 3.47.5 (stable) dan Dart 3.13.4

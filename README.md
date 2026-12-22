@@ -2,6 +2,8 @@
 
 Aplikasi catatan sederhana yang dibangun dengan Flutter untuk tugas **Implementasi Hive/SQLite di Notes App**. Pengguna dapat melihat, menambah, mengedit, dan menghapus catatan; seluruh data disimpan secara lokal di perangkat menggunakan **Hive** sehingga tetap ada setelah aplikasi ditutup.
 
+**Repository GitHub:** https://github.com/muhammadabiyyuaban2023-dev/notes-app-flutter/tree/hive-bloc
+
 **Identitas**
 
 - Nama: Carlos Bayu Fernando Gausa
